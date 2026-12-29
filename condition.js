@@ -16,3 +16,6 @@ else {
 }
 
 console.log("Done");
+
+
+// console.log("You can", (a < 18 ? "not drive" : "drive"))
