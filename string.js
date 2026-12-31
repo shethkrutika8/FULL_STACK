@@ -38,3 +38,13 @@ console.log(text.concat(" is a friend of ", friend, " ok"))
 
 let friend2 = "    Milan    "
 console.log(friend2.trim())
+
+//string is immutable
+
+let name1 = "Krutika"
+console.log(name[0])
+
+//QuickQuiz : use a for loop to print a String
+for (let i =0; i<name1.length; i++){
+    console.log(name1[i])
+}
