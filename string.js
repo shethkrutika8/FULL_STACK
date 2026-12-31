@@ -1,6 +1,6 @@
 
 //double quote string
- let name = "krutika"
+let name = "krutika"
 console.log(name)
 
 //find the length of the string
@@ -22,3 +22,19 @@ let girl1 = "krutika"
 let girl2 = "Kuku"
 let sentence = `${girl1} is a friend of ${girl2}`
 console.log(sentence)
+
+
+//string Manipulation
+let text = "Krutika"
+console.log(name.length)
+console.log(name.toUpperCase())
+console.log(name.toLowerCase())
+console.log(text.slice(2, 4))
+console.log(text.slice(4))
+console.log(text.replace("ka", "or"))
+
+let friend = "Milan"
+console.log(text.concat(" is a friend of ", friend, " ok"))
+
+let friend2 = "    Milan    "
+console.log(friend2.trim())
