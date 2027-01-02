@@ -28,8 +28,8 @@ let g = marks.unshift(12) //first element as a add kre
 console.log(g)
 console.log(marks)
 
-let h = marks.delete[4] //delete the element at index 4
-console.log(h)
-console.log(marks)
 
+delete marks[0]
+console.log(marks)
+console.log(marks.length)
 
